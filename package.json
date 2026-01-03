@@ -1,0 +1,23 @@
+{
+  "name": "pokemon-data-exploration",
+  "version": "1.0.0",
+  "description": "Pokemon data exploration for portfolio visualization project",
+  "scripts": {
+    "fetch": "tsx scripts/fetch-and-load.ts",
+    "explore": "tsx scripts/explore.ts",
+    "notebook": "source venv/bin/activate && jupyter lab notebooks/",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.0.3",
+    "better-sqlite3": "^12.5.0",
+    "simple-statistics": "^7.8.8",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

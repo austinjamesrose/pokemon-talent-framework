@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+venv/
+dist/
+
+# Data pipeline cache (large, regeneratable via npm run fetch)
+scripts/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+.ipynb_checkpoints/
+
+# Claude Code internal
+.claude/
+claude.md
+
+# Environment variables (if any)
+.env
+.env.local
